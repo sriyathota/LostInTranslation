@@ -1,0 +1,4 @@
+cluster,source_char_len,translation_char_len,source_word_count,translation_word_count,length_ratio,digit_count_diff,punct_count_diff
+0,41.743,146.179,2.49,23.809,3.706,0.162,0.956
+1,215.454,249.814,36.116,35.716,1.173,0.077,2.698
+2,99.807,438.814,2.183,68.083,4.538,0.974,2.595
