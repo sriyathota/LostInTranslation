@@ -1,5 +1,5 @@
 # Lost In Translation: Detecting Fluent But Meaning-Lacking Translations
-
+## Members: Sriya Thota, Savvy Dusad, Sanjana Polavarapu, Anika Gaddam, Aumrita Maitra
 ## Introduction
 
 Machine translation has made communicating across languages easier, but grammatically correct translations can still misrepresent the original meaning. Our project, **Lost In Translation**, investigates whether machine learning can predict when a translation preserves fluency but loses semantic meaning, which we call **Fluent But Meaning-Lacking (FBML)**.
